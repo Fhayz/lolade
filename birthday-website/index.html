@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Lolade! 💕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="background-music" loop>
+        <source src="https://assets.mixkit.co/active_storage/musics/47411-beautiful-piano-love-romantic-song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <h1 class="logo">💕 Happy Birthday Lolade! 💕</h1>
+            <div class="nav-links">
+                <a href="#slideshow" class="nav-link">Slideshow</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#videos" class="nav-link">Videos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title animated-title">
+                <span class="title-letter" style="animation-delay: 0s;">H</span>
+                <span class="title-letter" style="animation-delay: 0.05s;">A</span>
+                <span class="title-letter" style="animation-delay: 0.1s;">P</span>
+                <span class="title-letter" style="animation-delay: 0.15s;">P</span>
+                <span class="title-letter" style="animation-delay: 0.2s;">Y</span>
+                <br>
+                <span class="title-letter" style="animation-delay: 0.25s;">B</span>
+                <span class="title-letter" style="animation-delay: 0.3s;">I</span>
+                <span class="title-letter" style="animation-delay: 0.35s;">R</span>
+                <span class="title-letter" style="animation-delay: 0.4s;">T</span>
+                <span class="title-letter" style="animation-delay: 0.45s;">H</span>
+                <span class="title-letter" style="animation-delay: 0.5s;">D</span>
+                <span class="title-letter" style="animation-delay: 0.55s;">A</span>
+                <span class="title-letter" style="animation-delay: 0.6s;">Y</span>
+                <br>
+                <span class="title-letter" style="animation-delay: 0.65s;">L</span>
+                <span class="title-letter" style="animation-delay: 0.7s;">O</span>
+                <span class="title-letter" style="animation-delay: 0.75s;">L</span>
+                <span class="title-letter" style="animation-delay: 0.8s;">A</span>
+                <span class="title-letter" style="animation-delay: 0.85s;">D</span>
+                <span class="title-letter" style="animation-delay: 0.9s;">E</span>
+            </h2>
+            <p class="hero-subtitle">The most wonderful person in my life</p>
+            <div class="countdown">
+                <p id="countdown-text">Celebrating you today! 🎉</p>
+            </div>
+            <button class="cta-button" onclick="scrollToSlideshow()">View Our Memories</button>
+        </div>
+        <div class="hero-image-container">
+            <img src="assets/images/hero.jpg" alt="Birthday Girl" class="hero-image">
+        </div>
+    </section>
+
+    <!-- Slideshow Section -->
+    <section id="slideshow" class="slideshow-section">
+        <h2 class="section-title">Our Memories Together</h2>
+        <div class="slideshow-container">
+            <div class="slides"></div>
+            <button class="slide-button prev" onclick="changeSlide(-1)">❮</button>
+            <button class="slide-button next" onclick="changeSlide(1)">❯</button>
+            <div class="slide-dots"></div>
+        </div>
+        <p class="slide-counter"><span id="current-slide">1</span> / <span id="total-slides">20</span></p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title">Photo Gallery</h2>
+        <div class="gallery-grid"></div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="videos-section">
+        <h2 class="section-title">Our Videos</h2>
+        <div class="videos-container"></div>
+    </section>
+
+    <!-- Birthday Message Section -->
+    <section class="message-section">
+        <div class="message-content">
+            <h2>Happy Birthday Lolade!</h2>
+            <div class="messages-container">
+                <p class="birthday-message active" id="message-0">
+                    You are the most wonderful person in my life. Thank you for all the beautiful 
+                    moments we've shared together. Every day with you is a blessing, and I cherish 
+                    every single memory. You make me smile, you inspire me, and you mean everything 
+                    to me. Happy Birthday to the most amazing woman I know. I love you! 💕
+                </p>
+            </div>
+            <button class="message-nav-btn prev-msg" onclick="changeMessage(-1)">❮</button>
+            <button class="message-nav-btn next-msg" onclick="changeMessage(1)">❯</button>
+            <p class="message-counter"><span id="current-message">1</span> / <span id="total-messages">10</span></p>
+            <div class="hearts-animation">
+                <span class="heart">💕</span>
+                <span class="heart">💕</span>
+                <span class="heart">💕</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with love for your special day 💕</p>
+    </footer>
+
+    <!-- Modal for full-screen image viewing -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
